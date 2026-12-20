@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-20T10:00:00+08:00",
+ "updatedAt": "2026-12-20T14:19:00+08:00",
  "owner": "jb8177919",
  "repo": "video-search-workbench",
  "branch": "main",
@@ -17,21 +17,14 @@
      "pages": [
       {
        "id": "pg1",
-       "title": "收藏里讲 SU7 外观的视频",
-       "query": {"platform": "douyin", "keyword": "SU7 外观 设计", "scopes": ["收藏"], "timeRange": "近一年"},
+       "title": "收藏里讲「鼠标集群剪辑」的视频",
+       "query": {"platform": "douyin", "keyword": "鼠标集群剪辑", "scopes": ["收藏"], "timeRange": "近一年"},
        "lastRun": {
-        "at": "2026-12-20 10:00",
-        "hitCount": 12,
-        "summary": "这 12 条主要在聊三件事：一是低趴宽体的车身比例和溜背线条为什么显得运动；二是轮毂样式、灯组和配色对外观气质的影响；三是同价位车型的外观对比。其中 2 条有实车细节实拍，适合当造型参考。",
-        "tags": ["外观设计", "轮毂与灯组", "同价位对比", "实拍细节"],
-        "items": [
-         {"id": "v1", "platform": "抖音", "title": "实拍解析：这台 SU7 的宽体姿态是怎么来的", "author": "@车言车语", "publishedAt": "2026-08-30", "collectedAt": "2026-09-12", "duration": "01:42", "url": "https://www.douyin.com/", "points": ["轮距加宽让低趴感更明显", "溜背折线的光影是重点", "三个机位拍出宽体姿态"], "tone": "blue"},
-         {"id": "v2", "platform": "抖音", "title": "轮毂换色前后对比｜同款车两种气质", "author": "@设计小站", "publishedAt": "2026-07-21", "collectedAt": "2026-08-03", "duration": "03:08", "url": "https://www.douyin.com/", "points": ["亮银更显车身的流畅线条", "熏黑在棚拍下更整、更凶", "阴天实拍两者差别不大"], "tone": "slate"},
-         {"id": "v3", "platform": "抖音", "title": "为什么新势力都爱溜背？SU7 线条拆解", "author": "@老张聊车", "publishedAt": "2026-06-18", "collectedAt": "2026-07-02", "duration": "05:26", "url": "https://www.douyin.com/", "points": ["溜背兼顾风阻与辨识度", "C 柱折线决定车尾轻重", "对比三台同价位轿跑"], "tone": "ink"},
-         {"id": "v4", "platform": "抖音", "title": "灯组设计对比：贯穿式大灯怎么做出差异", "author": "@工业设计笔记", "publishedAt": "2026-05-09", "collectedAt": "2026-05-20", "duration": "02:17", "url": "https://www.douyin.com/", "points": ["贯穿灯带要靠分段避免廉价", "内部光导结构是记忆点", "转向灯节奏也能成为符号"], "tone": "amber"},
-         {"id": "v5", "platform": "抖音", "title": "20 万级轿跑外观横评，谁更耐看", "author": "@造车小事", "publishedAt": "2026-03-27", "collectedAt": "2026-04-11", "duration": "04:05", "url": "https://www.douyin.com/", "points": ["耐看取决于比例而非细节堆料", "SU7 车头低、视觉重心靠后", "三台车里它的配色最挑光线"], "tone": "teal"},
-         {"id": "v6", "platform": "抖音", "title": "夜景实拍：SU7 尾灯亮起的那一刻", "author": "@拍车的阿泽", "publishedAt": "2025-12-14", "collectedAt": "2026-01-06", "duration": "01:33", "url": "https://www.douyin.com/", "points": ["环形尾灯夜间辨识度很高", "暗光下漆面呈现冷灰色", "低机位仰拍能拉长车尾"], "tone": "violet"}
-        ]
+        "at": "2026-12-20 14:19",
+        "hitCount": 0,
+        "summary": "这一轮在收藏范围里没有命中。「鼠标集群剪辑」按近一年（2025-12-20 起）检索收藏返回 0 条；再逐页翻查最近的收藏记录同样为空，说明账号侧的收藏数据本轮没有返回。同关键词在抖音全站近一年有二十多条相关内容，主体是「豆包连接剪映 + swarm-cursors 鼠标集群」的自动剪辑演示。建议把范围放宽到全站，或把关键词缩短成「鼠标集群」再跑一次。",
+        "tags": ["收藏无命中", "全站有内容", "剪映自动剪辑", "建议换范围"],
+        "items": []
        }
       }
      ]
